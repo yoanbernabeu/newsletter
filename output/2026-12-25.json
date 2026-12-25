@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-12-25T14:33:53Z",
+  "subject": "SQLite et protocole AT : l'aube d'un web de données décentralisé",
+  "editorial": "L'écosystème SQLite traverse une métamorphose fascinante, passant d'un simple format de fichier local à une véritable infrastructure de collaboration décentralisée. Ce qui était autrefois un outil de niche pour les développeurs d'applications embarquées devient le pivot central d'un web où la donnée est à la fois modulaire, portable et immédiatement exploitable par tous.\n\nLa récente documentation de Simon Willison sur la création de plugins pour Datasette révèle un changement de paradigme dans la production logicielle. En combinant des modèles standardisés comme Cookiecutter avec la puissance de l'IA via Claude Code, le coût marginal de création d'un outil spécifique tombe presque à zéro. L'automatisation totale du déploiement via GitHub Actions n'est plus une option de luxe mais le socle d'une culture du partage instantané.\n\nCette tendance à la simplification rencontre une autre innovation majeure : l'intégration du protocole AT, celui-là même qui propulse Bluesky, pour le partage de bases de données. Avec dbshare.town, nous voyons émerger un modèle de publication sans serveur centralisé où l'infrastructure sociale devient le vecteur de diffusion de la donnée structurée. C'est une réponse élégante aux problèmes de coût d'hébergement qui freinent souvent l'open data.\n\nL'utilisation de Datasette Lite, qui s'exécute entièrement dans le navigateur du client, boucle la boucle de cette architecture moderne. En éliminant le besoin de serveurs backend pour l'exploration des données, on réduit la friction de consommation au minimum technique possible. L'utilisateur n'est plus un simple spectateur, il devient un analyste capable de requêter des jeux de données complexes en un clic depuis un lien partagé sur un réseau social.\n\nPour les professionnels de la donnée, le message est clair : la maîtrise des outils de micro-publication comme SQLite et Datasette est en train de devenir une compétence aussi fondamentale que l'écriture de scripts de nettoyage. Nous nous dirigeons vers un futur où la donnée ne sera plus enfermée dans des silos applicatifs mais circulera librement sous forme de petits fichiers intelligents et extensibles.",
+  "highlights": [
+    {
+      "title": "Guide de création et de publication des plugins Datasette",
+      "source_name": "Simon Willison's Weblog",
+      "source_url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "analysis": "Ce guide ne se contente pas d'expliquer comment coder un plugin, il définit un nouveau standard d'agilité pour les outils de données. L'adoption massive de l'IA pour générer le code métier, couplée à une automatisation rigoureuse, permet aux développeurs de se concentrer sur l'innovation fonctionnelle plutôt que sur la tuyauterie. Pour les entreprises, c'est l'opportunité de créer des outils internes sur mesure à une vitesse sans précédent."
+    },
+    {
+      "title": "Partage de bases de données SQLite sur dbshare.town",
+      "source_name": "Simon Willison's Weblog",
+      "source_url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "analysis": "L'utilisation du protocole AT pour le partage de bases SQLite marque une étape cruciale vers un web de données souverain. En séparant la localisation de la donnée de son accès via Datasette Lite, dbshare.town préfigure un écosystème où le partage d'information structurée est aussi fluide qu'un post sur un réseau social. Cette approche décentralisée réduit drastiquement les barrières à l'entrée pour les projets de transparence et d'open data citoyens."
+    }
+  ],
+  "resources": []
+}
